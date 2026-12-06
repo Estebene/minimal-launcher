@@ -1,6 +1,6 @@
 # Minimal Launcher
 
-A clean-room, minimalist text-only Android home screen launcher built with Kotlin and Jetpack Compose, inspired by Olauncher and designed for rock-solid stability and smooth performance.
+A clean, minimalist text-only Android home screen launcher built with Kotlin and Jetpack Compose, inspired by Olauncher.
 
 ## Features
 
